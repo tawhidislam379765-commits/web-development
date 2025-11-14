@@ -1,0 +1,339 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MyTube Documentation – Advanced Version</title>
+
+    <style>
+        /* ==== GLOBAL STYLES ==== */
+        :root {
+            --bg: #f5f5f5;
+            --text: #333;
+            --highlight: #d32f2f;
+            --card-bg: #ffffff;
+            --border: #ddd;
+        }
+
+        /* Dark mode */
+        body.dark {
+            --bg: #1e1e1e;
+            --text: #f0f0f0;
+            --card-bg: #2a2a2a;
+            --border: #444;
+        }
+
+        body {
+            font-family: "Segoe UI", Tahoma, sans-serif;
+            background: var(--bg);
+            color: var(--text);
+            margin: 0;
+            padding: 0;
+            display: flex;
+        }
+
+        h1, h2, h3, h4 {
+            color: var(--highlight);
+        }
+
+        /* ==== SIDEBAR ==== */
+        aside {
+            position: sticky;
+            top: 0;
+            height: 100vh;
+            width: 250px;
+            background: #ffffff;
+            border-right: 1px solid var(--border);
+            padding: 30px;
+            overflow-y: auto;
+        }
+
+        aside h3 {
+            margin-bottom: 10px;
+            font-size: 18px;
+        }
+
+        nav a {
+            display: block;
+            text-decoration: none;
+            color: var(--text);
+            padding: 6px 0;
+            transition: 0.2s;
+        }
+
+        nav a:hover {
+            color: var(--highlight);
+            transform: translateX(3px);
+        }
+
+        /* ==== MAIN CONTENT ==== */
+        main {
+            flex: 1;
+            padding: 40px;
+        }
+
+        section {
+            background: var(--card-bg);
+            padding: 25px;
+            border-radius: 10px;
+            margin-bottom: 30px;
+            border: 1px solid var(--border);
+            box-shadow: 0 2px 4px rgba(0,0,0,0.05);
+        }
+
+        code {
+            background-color: #eee;
+            padding: 3px 6px;
+            border-radius: 4px;
+        }
+
+        pre {
+            background-color: #272822;
+            color: #f8f8f2;
+            padding: 15px;
+            border-radius: 8px;
+            overflow-x: auto;
+        }
+
+        ul, ol {
+            margin-left: 20px;
+        }
+
+        /* ==== DARK MODE TOGGLE ==== */
+        #themeToggle {
+            position: fixed;
+            bottom: 20px;
+            right: 20px;
+            background: var(--highlight);
+            color: white;
+            border: none;
+            padding: 12px 18px;
+            border-radius: 25px;
+            cursor: pointer;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+        }
+
+        #themeToggle:hover {
+            opacity: 0.9;
+        }
+    </style>
+</head>
+
+<body>
+
+    <!-- SIDEBAR NAVIGATION -->
+    <aside>
+        <h3>📘 Documentation</h3>
+        <nav>
+            <a href="#overview">Overview</a>
+            <a href="#features">Features</a>
+            <a href="#structure">File Structure</a>
+            <a href="#tech">Technologies</a>
+            <a href="#run">How to Run</a>
+            <a href="#sources">Video Sources</a>
+            <a href="#missing">Not Included</a>
+            <a href="#browser">Compatibility</a>
+            <a href="#issues">Known Issues</a>
+            <a href="#storage">Storage</a>
+            <a href="#criteria">Evaluation Criteria</a>
+            <a href="#bonus">Bonus Features</a>
+            <a href="#quality">Code Quality</a>
+            <a href="#testing">Testing</a>
+            <a href="#future">Future Enhancements</a>
+            <a href="#credits">Credits</a>
+            <a href="#license">License</a>
+        </nav>
+    </aside>
+
+    <!-- MAIN CONTENT -->
+    <main>
+        <h1>MyTube – Mini Video Platform</h1>
+
+        <section id="overview">
+            <h2>Overview</h2>
+            <p>MyTube is a mini YouTube-style video platform built using pure HTML, CSS, and JavaScript. It is fully client-side and runs without any backend.</p>
+        </section>
+
+        <section id="features">
+            <h2>Features Implemented</h2>
+
+            <h3>Core Features</h3>
+            <ul>
+                <li>Responsive video grid</li>
+                <li>Video player page</li>
+                <li>Real-time search filter</li>
+                <li>Theme toggle</li>
+                <li>Full mobile responsiveness</li>
+            </ul>
+
+            <h3>Interactive Features</h3>
+            <ul>
+                <li>Like button with counter</li>
+                <li>Comment system</li>
+                <li>Watch Later list</li>
+                <li>Related video sidebar</li>
+            </ul>
+        </section>
+
+        <section id="structure">
+            <h2>File Structure</h2>
+            <pre>
+mytube/
+│── index.html
+│── video.html
+│── css/
+│   └── style.css
+│── js/
+│   ├── app.js
+│   └── video.js
+└── README.md
+            </pre>
+        </section>
+
+        <section id="tech">
+            <h2>Technologies Used</h2>
+            <ul>
+                <li>HTML5</li>
+                <li>CSS3 (Grid, Flexbox)</li>
+                <li>Vanilla JavaScript (ES6+)</li>
+                <li>LocalStorage API</li>
+            </ul>
+        </section>
+
+        <section id="run">
+            <h2>How to Run</h2>
+            <ol>
+                <li>Download the project</li>
+                <li>Open <code>index.html</code> in a browser</li>
+                <li>No server required</li>
+            </ol>
+        </section>
+
+        <section id="sources">
+            <h2>Video Sources</h2>
+            <ul>
+                <li>Google Test Videos</li>
+                <li>Thumbnails from Unsplash</li>
+            </ul>
+        </section>
+
+        <section id="missing">
+            <h2>Features Not Included</h2>
+            <ul>
+                <li>User login</li>
+                <li>Video upload</li>
+                <li>Backend system</li>
+                <li>Playlists/channels</li>
+            </ul>
+        </section>
+
+        <section id="browser">
+            <h2>Browser Compatibility</h2>
+            <ul>
+                <li>Chrome 90+</li>
+                <li>Firefox 88+</li>
+                <li>Safari 14+</li>
+                <li>Edge 90+</li>
+            </ul>
+        </section>
+
+        <section id="issues">
+            <h2>Known Issues</h2>
+            <p>No major issues reported.</p>
+        </section>
+
+        <section id="storage">
+            <h2>Storage</h2>
+            <p>LocalStorage saves:</p>
+            <ul>
+                <li>Theme preference</li>
+                <li>Watch Later items</li>
+                <li>Likes</li>
+                <li>Comments</li>
+            </ul>
+        </section>
+
+        <section id="criteria">
+            <h2>Evaluation Criteria Met</h2>
+            <ul>
+                <li>Responsive design</li>
+                <li>Semantic HTML</li>
+                <li>JavaScript filtering</li>
+                <li>Functional like & comment systems</li>
+            </ul>
+        </section>
+
+        <section id="bonus">
+            <h2>Bonus Features</h2>
+            <ul>
+                <li>Theme toggle</li>
+                <li>CSS animations</li>
+                <li>Notification system</li>
+            </ul>
+        </section>
+
+        <section id="quality">
+            <h2>Code Quality</h2>
+            <ul>
+                <li>Clear naming</li>
+                <li>Consistent formatting</li>
+                <li>DRY principles</li>
+            </ul>
+        </section>
+
+        <section id="testing">
+            <h2>Testing Instructions</h2>
+            <ul>
+                <li>Use search bar</li>
+                <li>Test theme toggle</li>
+                <li>Try Watch Later</li>
+                <li>Like a video</li>
+                <li>Submit comments</li>
+            </ul>
+        </section>
+
+        <section id="future">
+            <h2>Future Enhancements</h2>
+            <ul>
+                <li>Video categories</li>
+                <li>Sorting system</li>
+                <li>Keyboard shortcuts</li>
+                <li>Watch history</li>
+            </ul>
+        </section>
+
+        <section id="credits">
+            <h2>Credits</h2>
+            <ul>
+                <li>Thumbnails: Unsplash</li>
+                <li>Videos: Google Test Videos</li>
+                <li>Icons: Custom SVG</li>
+            </ul>
+        </section>
+
+        <section id="license">
+            <h2>License</h2>
+            <p>Educational use only.</p>
+        </section>
+
+    </main>
+
+    <!-- DARK MODE BUTTON -->
+    <button id="themeToggle">Toggle Theme</button>
+
+    <script>
+        // Dark Mode Toggle
+        const toggle = document.getElementById("themeToggle");
+        toggle.addEventListener("click", () => {
+            document.body.classList.toggle("dark");
+            localStorage.setItem("theme", document.body.classList.contains("dark") ? "dark" : "light");
+        });
+
+        // Load saved theme
+        if (localStorage.getItem("theme") === "dark") {
+            document.body.classList.add("dark");
+        }
+    </script>
+
+</body>
+</html>
